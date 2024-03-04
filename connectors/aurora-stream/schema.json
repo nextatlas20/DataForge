@@ -1,0 +1,10 @@
+{
+  "slug": "aurora-stream",
+  "class": "streaming",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ]
+}
