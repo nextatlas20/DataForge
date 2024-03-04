@@ -1,0 +1,10 @@
+{
+  "slug": "atlas-cache",
+  "class": "batch",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ]
+}
