@@ -1,0 +1,6 @@
+{
+  "slug": "granite-etl",
+  "class": "batch",
+  "tier": "silver",
+  "steward": "hana"
+}

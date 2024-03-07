@@ -1,0 +1,10 @@
+{
+  "slug": "granite-etl",
+  "class": "batch",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ]
+}
