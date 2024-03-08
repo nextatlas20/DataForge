@@ -1,0 +1,10 @@
+{
+  "slug": "harbor-sink",
+  "class": "batch",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "slug": "harbor-sink",
+  "class": "batch",
+  "tier": "gold",
+  "steward": "riley"
+}
