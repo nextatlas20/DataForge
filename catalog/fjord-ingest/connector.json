@@ -1,0 +1,6 @@
+{
+  "slug": "fjord-ingest",
+  "class": "streaming",
+  "tier": "silver",
+  "steward": "gustav"
+}

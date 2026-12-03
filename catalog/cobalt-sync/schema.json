@@ -1,0 +1,10 @@
+{
+  "slug": "cobalt-sync",
+  "class": "batch",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ]
+}
