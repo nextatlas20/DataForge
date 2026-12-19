@@ -1,0 +1,10 @@
+{
+  "slug": "ember-export",
+  "class": "batch",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "cobalt-sync",
+    "class": "batch",
+    "tier": "silver",
+    "steward": "bruno"
+  },
+  {
+    "slug": "ember-export",
+    "class": "batch",
+    "tier": "gold",
+    "steward": "fatima"
+  },
+  {
+    "slug": "fjord-ingest",
+    "class": "streaming",
+    "tier": "silver",
+    "steward": "gustav"
+  }
+]

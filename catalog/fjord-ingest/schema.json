@@ -1,0 +1,10 @@
+{
+  "slug": "fjord-ingest",
+  "class": "streaming",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    }
+  ]
+}
